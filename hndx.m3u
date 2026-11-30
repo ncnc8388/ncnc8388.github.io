@@ -110,9 +110,9 @@ http://118.251.19.58:8188/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://118.251.19.58:8188/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.30.8:8188/udp/239.76.253.134:9000
+http://58.46.71.136:8188/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.30.8:8188/udp/239.76.246.134:1234
+http://58.46.71.136:8188/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://171.213.172.253:8123/udp/239.94.2.51:5140
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
@@ -138,9 +138,9 @@ http://118.251.19.58:8188/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://118.251.19.58:8188/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.30.8:8188/udp/239.76.253.135:9000
+http://58.46.71.136:8188/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.30.8:8188/udp/239.76.246.135:1234
+http://58.46.71.136:8188/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://171.213.172.253:8123/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -159,20 +159,34 @@ http://ncncha.cloudns.ch:9977/play?id=798uBo4rvWA&quality=720p
 http://ncncha.cloudns.ch:9977/play?id=vr3XyVCR4T0&quality=720p
 #EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】台北選戰蔣萬安大勝 藍營穩住基本盤｜桑切斯警告極右翼上台將致西班牙倒退｜菲律賓副總統莎拉稱絕不會主動辭職｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】台北選戰蔣萬安大勝 藍營穩住基本盤｜桑切斯警告極右翼上台將致西班牙倒退｜菲律賓副總統莎拉稱絕不會主動辭職｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】台北選戰蔣萬安大勝 藍營穩住基本盤｜桑切斯警告極右翼上台將致西班牙倒退｜菲律賓副總統莎拉稱絕不會主動辭職｜24-hour live news｜24小时直播间#鳳凰衛視
 http://ncncha.cloudns.ch:9977/play?id=Ry--eMIjYLQ&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews.png" group-title="youtube",youtube [LIVE] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=BSQzAcrfaJI&quality=720p
 #EXTINF:-1 tvg-name="youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／看藍綠翻轉直言「國民黨敗選」！他點名4人負責：這大咖傷最重／民眾黨北市議員「6席全到位」全壘打#新聞大白話 #少康戰情室 #國民大會 #國民開小會" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／看藍綠翻轉直言「國民黨敗選」！他點名4人負責：這大咖傷最重／民眾黨北市議員「6席全到位」全壘打#新聞大白話 #少康戰情室 #國民大會 #國民開小會.png" group-title="youtube",youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／看藍綠翻轉直言「國民黨敗選」！他點名4人負責：這大咖傷最重／民眾黨北市議員「6席全到位」全壘打#新聞大白話 #少康戰情室 #國民大會 #國民開小會
 http://ncncha.cloudns.ch:9977/play?id=Cb5MRzy0aiQ&quality=720p
-#EXTINF:-1 tvg-name="youtube [VOD] 「中國國際航展」30週年規模創新高! "航母五件套全亮相"055萬噸大驅首度開放! 將於12月7-13在廣東珠海登場!" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 「中國國際航展」30週年規模創新高! "航母五件套全亮相"055萬噸大驅首度開放! 將於12月7-13在廣東珠海登場!.png" group-title="youtube",youtube [VOD] 「中國國際航展」30週年規模創新高! "航母五件套全亮相"055萬噸大驅首度開放! 將於12月7-13在廣東珠海登場!
-http://ncncha.cloudns.ch:9977/play?id=gSP4sftts9w&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】納坦雅胡最後一搏 提議"總理輪替"政治續命 20261129" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】納坦雅胡最後一搏 提議"總理輪替"政治續命 20261129.png" group-title="youtube",youtube [VOD] 【每日必看】納坦雅胡最後一搏 提議"總理輪替"政治續命 20261129
-http://ncncha.cloudns.ch:9977/play?id=kJUxUXovIH0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞.png" group-title="youtube",youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=o-ZAoEjrGG0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞.png" group-title="youtube",youtube [VOD] 【2026選後特報】綠地方版圖擴張vs.藍守雙北痛失台中！國民黨內權力板塊洗牌 賴清德對內有交代=2028備足底氣？第三勢力不容輕忽 民眾黨分競合擊策略成功｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=MwEwtq9QGJU&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】CIA對華密件公開？ 中國反制日菲打樣？【#新聞大白話】20261129 #CIA #中國 #高市" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】CIA對華密件公開？ 中國反制日菲打樣？【#新聞大白話】20261129 #CIA #中國 #高市.png" group-title="youtube",youtube [VOD] 【SUB】CIA對華密件公開？ 中國反制日菲打樣？【#新聞大白話】20261129 #CIA #中國 #高市
+http://ncncha.cloudns.ch:9977/play?id=VuPVsoYdZro&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】任正非謝川普賜箭 荷蘭嗆美國管太多？【#新聞大白話】20261129 #川普 #荷蘭 #美國" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】任正非謝川普賜箭 荷蘭嗆美國管太多？【#新聞大白話】20261129 #川普 #荷蘭 #美國.png" group-title="youtube",youtube [VOD] 【SUB】任正非謝川普賜箭 荷蘭嗆美國管太多？【#新聞大白話】20261129 #川普 #荷蘭 #美國
+http://ncncha.cloudns.ch:9977/play?id=IGnUU8LpSk0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】蔣萬安橫掃台北10區! 徐巧芯深度看盤:萬華北投中山全翻盤 全台北唯獨「王世堅這區」還挺綠" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】蔣萬安橫掃台北10區! 徐巧芯深度看盤:萬華北投中山全翻盤 全台北唯獨「王世堅這區」還挺綠.png" group-title="youtube",youtube [VOD] 【全程字幕】蔣萬安橫掃台北10區! 徐巧芯深度看盤:萬華北投中山全翻盤 全台北唯獨「王世堅這區」還挺綠
+http://ncncha.cloudns.ch:9977/play?id=syL5fERv3qE&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【全程字幕】遭川普無情放生! 納坦雅胡電視前哭求「總理輪流當」 雷倩揭下台後「恐怖代價」：比政治死亡更慘" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【全程字幕】遭川普無情放生! 納坦雅胡電視前哭求「總理輪流當」 雷倩揭下台後「恐怖代價」：比政治死亡更慘.png" group-title="youtube",youtube [VOD] 【全程字幕】遭川普無情放生! 納坦雅胡電視前哭求「總理輪流當」 雷倩揭下台後「恐怖代價」：比政治死亡更慘
+http://ncncha.cloudns.ch:9977/play?id=avFqBHvO3Bs&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【完整版下集】鄭麗文：團結是藍營逃不掉的必修課 九合一選舉落幕啟動檢討？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版下集】鄭麗文：團結是藍營逃不掉的必修課 九合一選舉落幕啟動檢討？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅.png" group-title="youtube",youtube [VOD] 【完整版下集】鄭麗文：團結是藍營逃不掉的必修課 九合一選舉落幕啟動檢討？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅
+http://ncncha.cloudns.ch:9977/play?id=cbcHczNftD8&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【完整版中集】九合一後賴清德提前部署2028 陳其邁掌政院呼聲高卓閣揆不保？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版中集】九合一後賴清德提前部署2028 陳其邁掌政院呼聲高卓閣揆不保？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅.png" group-title="youtube",youtube [VOD] 【完整版中集】九合一後賴清德提前部署2028 陳其邁掌政院呼聲高卓閣揆不保？ #少康戰情室 20261129 #吳崢 #周榆修 #侯漢廷 #王鴻薇 #鍾沛君 #李柏毅
+http://ncncha.cloudns.ch:9977/play?id=3McHNhI8qHk&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】沈伯洋非典選法 難撼北市政黨結構｜力抗洋流 蔣萬安三關鍵守住藍天｜20261129｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】沈伯洋非典選法 難撼北市政黨結構｜力抗洋流 蔣萬安三關鍵守住藍天｜20261129｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】沈伯洋非典選法 難撼北市政黨結構｜力抗洋流 蔣萬安三關鍵守住藍天｜20261129｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=LEL_2TZLJRY&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】藍白合成績單 竹市過關.竹縣竹北雙輸｜熟面孔都輸秦慧珠.鍾小平.于北辰失利｜20261129｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】藍白合成績單 竹市過關.竹縣竹北雙輸｜熟面孔都輸秦慧珠.鍾小平.于北辰失利｜20261129｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】藍白合成績單 竹市過關.竹縣竹北雙輸｜熟面孔都輸秦慧珠.鍾小平.于北辰失利｜20261129｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=RZtaK_AH8mw&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】陳亭妃嚇出冷汗 謝龍介狂增5 6萬票票｜韓國瑜當年勝選 陰錯陽差幫高雄｜20261129｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】陳亭妃嚇出冷汗 謝龍介狂增5 6萬票票｜韓國瑜當年勝選 陰錯陽差幫高雄｜20261129｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】陳亭妃嚇出冷汗 謝龍介狂增5 6萬票票｜韓國瑜當年勝選 陰錯陽差幫高雄｜20261129｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=2pwuVZObBR0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】陳沂戰蔡康永 台北天空依舊湛藍｜蔣萬安逆轉勝 網:應謝水庫阿姨、陳沂｜20261129｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】陳沂戰蔡康永 台北天空依舊湛藍｜蔣萬安逆轉勝 網:應謝水庫阿姨、陳沂｜20261129｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】陳沂戰蔡康永 台北天空依舊湛藍｜蔣萬安逆轉勝 網:應謝水庫阿姨、陳沂｜20261129｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=UL-9GJawlGc&quality=360p
 #EXTINF:-1 tvg-name="youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜台灣九合一地方選舉今晚開票‼️蔣萬安大勝 穩住藍營基本盤｜藍綠白縣市版圖角力：2028“前哨戰”打響！｜邱毅、王尚智、何亮亮點評 #鳳凰衛視 #台灣 #九合一" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜台灣九合一地方選舉今晚開票‼️蔣萬安大勝 穩住藍營基本盤｜藍綠白縣市版圖角力：2028“前哨戰”打響！｜邱毅、王尚智、何亮亮點評 #鳳凰衛視 #台灣 #九合一.png" group-title="youtube",youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜台灣九合一地方選舉今晚開票‼️蔣萬安大勝 穩住藍營基本盤｜藍綠白縣市版圖角力：2028“前哨戰”打響！｜邱毅、王尚智、何亮亮點評 #鳳凰衛視 #台灣 #九合一
 http://ncncha.cloudns.ch:9977/play?id=MqbyUhB5SsI&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【🔴LIVE直播中】#介文汲#謝寒冰#李永萍#徐巧芯!蔣萬安超越馬防線 銀髮限定!李四川三區狂勝 白營全壘打!搖擺市巨變 普發5萬有譜! | 鄭亦真辣晚報20261129完整版@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=BSQzAcrfaJI&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 于北辰捧賴清德沈伯洋敗選 江啟臣盧秀燕太輕敵丟台中【#新聞大白話】20261129-9│#謝寒冰 #凌濤 #林穎秀" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 于北辰捧賴清德沈伯洋敗選 江啟臣盧秀燕太輕敵丟台中【#新聞大白話】20261129-9│#謝寒冰 #凌濤 #林穎秀.png" group-title="youtube",youtube [VOD] 于北辰捧賴清德沈伯洋敗選 江啟臣盧秀燕太輕敵丟台中【#新聞大白話】20261129-9│#謝寒冰 #凌濤 #林穎秀
-http://ncncha.cloudns.ch:9977/play?id=Q1Nqy4u0xkI&quality=360p
 #EXTINF:-1 tvg-name="youtube [VOD] 企業出海 先立足粵港澳大灣區❓ 于學軍：有其優勢 但融合要繼續打通❗️ #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 企業出海 先立足粵港澳大灣區❓ 于學軍：有其優勢 但融合要繼續打通❗️ #鳳凰衛視.png" group-title="youtube",youtube [VOD] 企業出海 先立足粵港澳大灣區❓ 于學軍：有其優勢 但融合要繼續打通❗️ #鳳凰衛視
 http://ncncha.cloudns.ch:9977/play?id=XAgHQgj4O6U&quality=360p
 #EXTINF:-1 tvg-name="youtube [VOD] 俄外交部證實普京與高市早苗在APEC峰會期間會晤 扎哈羅娃：應日方請求 冀推動兩國關係改善 #鳳凰衛視 #普京 #高市早苗 #APEC" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 俄外交部證實普京與高市早苗在APEC峰會期間會晤 扎哈羅娃：應日方請求 冀推動兩國關係改善 #鳳凰衛視 #普京 #高市早苗 #APEC.png" group-title="youtube",youtube [VOD] 俄外交部證實普京與高市早苗在APEC峰會期間會晤 扎哈羅娃：應日方請求 冀推動兩國關係改善 #鳳凰衛視 #普京 #高市早苗 #APEC
@@ -181,36 +195,20 @@ http://ncncha.cloudns.ch:9977/play?id=QKfKHUvk_8k&quality=360p
 http://ncncha.cloudns.ch:9977/play?id=zFj-0Fu7WgE&quality=360p
 #EXTINF:-1 tvg-name="youtube [VOD] 問天之路·創科新征程｜黎家盈圓夢太空只是起點！加碼科研投入、拓展國際合作 香港航天科技下一步如何發力？#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 問天之路·創科新征程｜黎家盈圓夢太空只是起點！加碼科研投入、拓展國際合作 香港航天科技下一步如何發力？#鳳凰衛視.png" group-title="youtube",youtube [VOD] 問天之路·創科新征程｜黎家盈圓夢太空只是起點！加碼科研投入、拓展國際合作 香港航天科技下一步如何發力？#鳳凰衛視
 http://ncncha.cloudns.ch:9977/play?id=A-lQYcbyL_s&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 戴立安民調大翻車! 陳鳳馨罕見痛批:他就是民進黨用過的衛生紙!" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 戴立安民調大翻車! 陳鳳馨罕見痛批:他就是民進黨用過的衛生紙!.png" group-title="youtube",youtube [VOD] 戴立安民調大翻車! 陳鳳馨罕見痛批:他就是民進黨用過的衛生紙!
-http://ncncha.cloudns.ch:9977/play?id=hLmbxl4OUm8&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 掃近6萬票"破紀錄"! 新莊土地公陳世軒"見這一幕"大破防哭慘了!" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 掃近6萬票"破紀錄"! 新莊土地公陳世軒"見這一幕"大破防哭慘了!.png" group-title="youtube",youtube [VOD] 掃近6萬票"破紀錄"! 新莊土地公陳世軒"見這一幕"大破防哭慘了!
-http://ncncha.cloudns.ch:9977/play?id=EX-kSO_yWHY&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 敗選下台扛責？李乾龍為鄭麗文抱不平：六都把她切割這麼乾淨 現在叫她扛責任？鍾東錦批評選舉策略雜亂無章 李：有欠公允 鄭主席非常努力輔選苦在心裡｜【政治懶人包】｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 敗選下台扛責？李乾龍為鄭麗文抱不平：六都把她切割這麼乾淨 現在叫她扛責任？鍾東錦批評選舉策略雜亂無章 李：有欠公允 鄭主席非常努力輔選苦在心裡｜【政治懶人包】｜TVBS新聞.png" group-title="youtube",youtube [VOD] 敗選下台扛責？李乾龍為鄭麗文抱不平：六都把她切割這麼乾淨 現在叫她扛責任？鍾東錦批評選舉策略雜亂無章 李：有欠公允 鄭主席非常努力輔選苦在心裡｜【政治懶人包】｜TVBS新聞
-http://ncncha.cloudns.ch:9977/play?id=U6UQltb8_g4&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 日本前首相為日本侵華道歉 轟-6K開應答器突抵近菲律賓【#新聞大白話】20261129-11│#楊永明 #李大中 #呂禮詩" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 日本前首相為日本侵華道歉 轟-6K開應答器突抵近菲律賓【#新聞大白話】20261129-11│#楊永明 #李大中 #呂禮詩.png" group-title="youtube",youtube [VOD] 日本前首相為日本侵華道歉 轟-6K開應答器突抵近菲律賓【#新聞大白話】20261129-11│#楊永明 #李大中 #呂禮詩
-http://ncncha.cloudns.ch:9977/play?id=EpYJxvDc9L0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 時事大破解｜特朗普“關稅戰”捲土重來：對華最高40%！內政受壓著急立威、遏制中國科技再擴戰線：東南亞也成靶心？孔永樂揭關鍵稅差：美國想堵中企後路 反逼產能回流中國！｜20261127 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事大破解｜特朗普“關稅戰”捲土重來：對華最高40%！內政受壓著急立威、遏制中國科技再擴戰線：東南亞也成靶心？孔永樂揭關鍵稅差：美國想堵中企後路 反逼產能回流中國！｜20261127 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 時事大破解｜特朗普“關稅戰”捲土重來：對華最高40%！內政受壓著急立威、遏制中國科技再擴戰線：東南亞也成靶心？孔永樂揭關鍵稅差：美國想堵中企後路 反逼產能回流中國！｜20261127 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=vqBOAwq1Ruc&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 李四川、蘇巧慧選後展開謝票！川伯回應鄭麗文去留  蘇巧慧曝蔡英文親赴競總暖心打氣【#2026九合一大選】#李四川 #蘇巧慧" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 李四川、蘇巧慧選後展開謝票！川伯回應鄭麗文去留  蘇巧慧曝蔡英文親赴競總暖心打氣【#2026九合一大選】#李四川 #蘇巧慧.png" group-title="youtube",youtube [VOD] 李四川、蘇巧慧選後展開謝票！川伯回應鄭麗文去留  蘇巧慧曝蔡英文親赴競總暖心打氣【#2026九合一大選】#李四川 #蘇巧慧
-http://ncncha.cloudns.ch:9977/play?id=VMqJAFwOxPM&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 柯志恩認敗選哽咽感謝支持者  允諾「我會老死在高雄」！賴瑞隆當選高雄市長喊：接棒陳其邁的最佳人選！【#2026九合一大選】#高雄 #柯志恩 #賴瑞隆" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 柯志恩認敗選哽咽感謝支持者  允諾「我會老死在高雄」！賴瑞隆當選高雄市長喊：接棒陳其邁的最佳人選！【#2026九合一大選】#高雄 #柯志恩 #賴瑞隆.png" group-title="youtube",youtube [VOD] 柯志恩認敗選哽咽感謝支持者  允諾「我會老死在高雄」！賴瑞隆當選高雄市長喊：接棒陳其邁的最佳人選！【#2026九合一大選】#高雄 #柯志恩 #賴瑞隆
-http://ncncha.cloudns.ch:9977/play?id=_21qfxF7oFg&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 柯志恩謝龍介四年多20萬票 賴清德怕陳其邁葉爾欽效應？【#新聞大白話】20261129-8│#謝寒冰 #凌濤 #林穎秀" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 柯志恩謝龍介四年多20萬票 賴清德怕陳其邁葉爾欽效應？【#新聞大白話】20261129-8│#謝寒冰 #凌濤 #林穎秀.png" group-title="youtube",youtube [VOD] 柯志恩謝龍介四年多20萬票 賴清德怕陳其邁葉爾欽效應？【#新聞大白話】20261129-8│#謝寒冰 #凌濤 #林穎秀
-http://ncncha.cloudns.ch:9977/play?id=foj7gvAnHI4&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 綠喊天命沈伯洋取代賴清德？他不太可能當副的想當正的？【#新聞大白話】20261129-10│#楊永明 #李大中 #呂禮詩" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 綠喊天命沈伯洋取代賴清德？他不太可能當副的想當正的？【#新聞大白話】20261129-10│#楊永明 #李大中 #呂禮詩.png" group-title="youtube",youtube [VOD] 綠喊天命沈伯洋取代賴清德？他不太可能當副的想當正的？【#新聞大白話】20261129-10│#楊永明 #李大中 #呂禮詩
-http://ncncha.cloudns.ch:9977/play?id=GbGhDSA3Xis&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 綠營拿下竹北 王淺秋氣到不想錄了! 怒轟"藍白不合"還要演幾次 #shorts" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 綠營拿下竹北 王淺秋氣到不想錄了! 怒轟"藍白不合"還要演幾次 #shorts.png" group-title="youtube",youtube [VOD] 綠營拿下竹北 王淺秋氣到不想錄了! 怒轟"藍白不合"還要演幾次 #shorts
-http://ncncha.cloudns.ch:9977/play?id=p1m0FpaMOs0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 荷蘭公開叫板美國ASML禁令 川普回味無窮又連發APEC照【#新聞大白話】20261129-12│#楊永明 #李大中 #呂禮詩" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 荷蘭公開叫板美國ASML禁令 川普回味無窮又連發APEC照【#新聞大白話】20261129-12│#楊永明 #李大中 #呂禮詩.png" group-title="youtube",youtube [VOD] 荷蘭公開叫板美國ASML禁令 川普回味無窮又連發APEC照【#新聞大白話】20261129-12│#楊永明 #李大中 #呂禮詩
-http://ncncha.cloudns.ch:9977/play?id=Z3aGKeu8f-w&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 蔣萬安狂掃78萬票! 沈伯洋「洋流」失敗慘敗 藍營大勝背後藏關鍵?｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 蔣萬安狂掃78萬票! 沈伯洋「洋流」失敗慘敗 藍營大勝背後藏關鍵?｜TVBS新聞.png" group-title="youtube",youtube [VOD] 蔣萬安狂掃78萬票! 沈伯洋「洋流」失敗慘敗 藍營大勝背後藏關鍵?｜TVBS新聞
-http://ncncha.cloudns.ch:9977/play?id=UaKNvleb-0w&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 藍營痛失多縣市! 盧秀燕本命區失守.何欣純翻轉台中 綠營大反攻!｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 藍營痛失多縣市! 盧秀燕本命區失守.何欣純翻轉台中 綠營大反攻!｜TVBS新聞.png" group-title="youtube",youtube [VOD] 藍營痛失多縣市! 盧秀燕本命區失守.何欣純翻轉台中 綠營大反攻!｜TVBS新聞
-http://ncncha.cloudns.ch:9977/play?id=BDKO4e0bLfY&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 謝龍介敗選喊話：要知道民生、土地的痛苦在哪裡！陳亭妃成台南第一位女市長！回應選民：台南的水庫 不能再核發新的光電執照！【#2026九合一大選】#台南 #謝龍介 #陳亭妃" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 謝龍介敗選喊話：要知道民生、土地的痛苦在哪裡！陳亭妃成台南第一位女市長！回應選民：台南的水庫 不能再核發新的光電執照！【#2026九合一大選】#台南 #謝龍介 #陳亭妃.png" group-title="youtube",youtube [VOD] 謝龍介敗選喊話：要知道民生、土地的痛苦在哪裡！陳亭妃成台南第一位女市長！回應選民：台南的水庫 不能再核發新的光電執照！【#2026九合一大選】#台南 #謝龍介 #陳亭妃
-http://ncncha.cloudns.ch:9977/play?id=wA3CAg6JsNo&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 賴瑞隆狂勝10萬票! 選後一早衝謝票 柯志恩陣營吞敗.高雄綠營議會也過半!｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 賴瑞隆狂勝10萬票! 選後一早衝謝票 柯志恩陣營吞敗.高雄綠營議會也過半!｜TVBS新聞.png" group-title="youtube",youtube [VOD] 賴瑞隆狂勝10萬票! 選後一早衝謝票 柯志恩陣營吞敗.高雄綠營議會也過半!｜TVBS新聞
-http://ncncha.cloudns.ch:9977/play?id=4FJFQdmv50w&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞.png" group-title="youtube",youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=-q0eRaGjRd4&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞.png" group-title="youtube",youtube [VOD] 大里.太平狂贏2.8萬票成關鍵！ 何欣純謝票：今天就是責任開始 親口回應普發現金 江啟臣失利盧秀燕陪謝票曝下一步回歸市政｜【政治懶人包】｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=dUxMMXhONJw&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞.png" group-title="youtube",youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=AfomyNaZfAY&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞.png" group-title="youtube",youtube [VOD] 李四川、蘇巧慧雙雙展開謝票！川伯讚對手「很強也很可敬」談鄭麗文去留川喊尊重黨決定 蘇巧慧曝蔡英文親赴競總暖心打氣：用她生命歷練開導我【全程字幕】｜TVBS新聞
+http://ncncha.cloudns.ch:9977/play?id=wrfQ-VIg3Dk&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【#大白話熱焦點】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【#大白話熱焦點】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋.png" group-title="youtube",youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【#大白話熱焦點】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋
+http://ncncha.cloudns.ch:9977/play?id=jWCcsu0204k&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【戰情室精選話題】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【戰情室精選話題】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋.png" group-title="youtube",youtube [VOD] 連任彩蛋！蔣萬安說到做到染白金髮謝票 夫人石舫亘稱讚新髮色！洋流沒能翻轉 沈伯洋談下一步計畫！【戰情室精選話題】#蔣萬安 #金髮 #銀白髮 #石舫亘 #洋流 #沈伯洋
+http://ncncha.cloudns.ch:9977/play?id=lKcBtpj_FrM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 鳳凰全球直擊LIVE｜歡迎神舟二十三號乘組凱旋‼️張志遠、黎家盈、巴基斯坦航天員齊尚·阿里同乘歸來【現場畫面·全程直擊】｜鳳凰記者在現場 #鳳凰衛視 #神23 #返回" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 鳳凰全球直擊LIVE｜歡迎神舟二十三號乘組凱旋‼️張志遠、黎家盈、巴基斯坦航天員齊尚·阿里同乘歸來【現場畫面·全程直擊】｜鳳凰記者在現場 #鳳凰衛視 #神23 #返回.png" group-title="youtube",youtube [VOD] 鳳凰全球直擊LIVE｜歡迎神舟二十三號乘組凱旋‼️張志遠、黎家盈、巴基斯坦航天員齊尚·阿里同乘歸來【現場畫面·全程直擊】｜鳳凰記者在現場 #鳳凰衛視 #神23 #返回
+http://ncncha.cloudns.ch:9977/play?id=J4p5qgbQLaI&quality=360p
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1
 http://192.168.10.193:8123/TVOD/3000000001000005308.m3u8?token=itv
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10
