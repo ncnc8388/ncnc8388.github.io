@@ -1,4 +1,104 @@
 #EXTM3U
+#EXTINF:-1 tvg-name=" CCTV-1综合" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-1综合.png" group-title="央视频道", CCTV-1综合
+http://219.150.217.47:6610/PLTV1/40/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-2财经" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-2财经.png" group-title="央视频道", CCTV-2财经
+http://219.150.217.47:6610/PLTV1/60/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-3综艺" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-3综艺.png" group-title="央视频道", CCTV-3综艺
+http://219.150.217.47:6610/PLTV1/80/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-4中文国际" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-4中文国际.png" group-title="央视频道", CCTV-4中文国际
+http://219.150.217.47:6610/PLTV1/100/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-5体育" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-5体育.png" group-title="央视频道", CCTV-5体育
+http://219.150.217.47:6610/PLTV1/120/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-5体育" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-5体育.png" group-title="央视频道", CCTV-5体育
+http://219.150.217.47:6610/PLTV2/3680/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-6电影" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-6电影.png" group-title="央视频道", CCTV-6电影
+http://219.150.217.47:6610/PLTV1/140/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-7国防军事" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-7国防军事.png" group-title="央视频道", CCTV-7国防军事
+http://219.150.217.47:6610/PLTV1/160/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-8电视剧" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-8电视剧.png" group-title="央视频道", CCTV-8电视剧
+http://219.150.217.47:6610/PLTV1/180/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-9纪录" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-9纪录.png" group-title="央视频道", CCTV-9纪录
+http://219.150.217.47:6610/PLTV1/200/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-10科教" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-10科教.png" group-title="央视频道", CCTV-10科教
+http://219.150.217.47:6610/PLTV1/220/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-11戏曲" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-11戏曲.png" group-title="央视频道", CCTV-11戏曲
+http://219.150.217.47:6610/PLTV1/240/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-12社会与法" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-12社会与法.png" group-title="央视频道", CCTV-12社会与法
+http://219.150.217.47:6610/PLTV1/260/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-13新闻" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-13新闻.png" group-title="央视频道", CCTV-13新闻
+http://219.150.217.47:6610/PLTV1/280/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-14少儿" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-14少儿.png" group-title="央视频道", CCTV-14少儿
+http://219.150.217.47:6610/PLTV1/300/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-15音乐" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-15音乐.png" group-title="央视频道", CCTV-15音乐
+http://219.150.217.47:6610/PLTV1/320/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-17" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-17.png" group-title="央视频道", CCTV-17
+http://219.150.217.47:6610/PLTV1/360/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="央视频道",CCTV17
+http://222.85.25.226/PLTV/88888888/224/3221227072/1.m3u8
+#EXTINF:-1 tvg-name=" CCTV-5+体育赛事" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-5+体育赛事.png" group-title="央视频道", CCTV-5+体育赛事
+http://219.150.217.47:6610/PLTV1/380/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" CCTV-5+体育赛事" tvg-logo="https://live.fanmingming.cn/tv/ CCTV-5+体育赛事.png" group-title="央视频道", CCTV-5+体育赛事
+http://222.85.25.226/PLTV/88888888/224/3221227220/1.m3u8
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="央视频道",CCTV4K
+http://123.160.108.7:6610/PLTV1/190059/1.m3u8?
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="央视频道",CCTV4K
+http://123.160.108.15:6610/PLTV1/190059/1.m3u8?
+#EXTINF:-1 tvg-name=" 东南卫视" tvg-logo="https://live.fanmingming.cn/tv/ 东南卫视.png" group-title="卫视频道", 东南卫视
+http://219.150.217.47:6610/PLTV1/1400/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 东方卫视" tvg-logo="https://live.fanmingming.cn/tv/ 东方卫视.png" group-title="卫视频道", 东方卫视
+http://219.150.217.47:6610/PLTV1/980/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 云南卫视" tvg-logo="https://live.fanmingming.cn/tv/ 云南卫视.png" group-title="卫视频道", 云南卫视
+http://219.150.217.47:6610/PLTV1/1320/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/ 凤凰中文.png" group-title="港澳频道", 凤凰中文
+http://36.36.200.198:44330/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name=" 凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/ 凤凰卫视.png" group-title="卫视频道", 凤凰卫视
+http://ncncha.cloudns.ch:9977/play?id=fN9uYWCjQaw&quality=720p
+#EXTINF:-1 tvg-name=" 北京卫视" tvg-logo="https://live.fanmingming.cn/tv/ 北京卫视.png" group-title="卫视频道", 北京卫视
+http://219.150.217.47:6610/PLTV1/1020/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 吉林卫视" tvg-logo="https://live.fanmingming.cn/tv/ 吉林卫视.png" group-title="卫视频道", 吉林卫视
+http://219.150.217.47:6610/PLTV1/1360/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 四川卫视" tvg-logo="https://live.fanmingming.cn/tv/ 四川卫视.png" group-title="卫视频道", 四川卫视
+http://219.150.217.47:6610/PLTV1/1260/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 天津卫视" tvg-logo="https://live.fanmingming.cn/tv/ 天津卫视.png" group-title="卫视频道", 天津卫视
+http://219.150.217.47:6610/PLTV1/1300/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/ 安徽卫视.png" group-title="卫视频道", 安徽卫视
+http://219.150.217.47:6610/PLTV1/1100/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 山东卫视" tvg-logo="https://live.fanmingming.cn/tv/ 山东卫视.png" group-title="卫视频道", 山东卫视
+http://219.150.217.47:6610/PLTV1/1080/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 广东卫视" tvg-logo="https://live.fanmingming.cn/tv/ 广东卫视.png" group-title="卫视频道", 广东卫视
+http://219.150.217.47:6610/PLTV1/1040/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 广西卫视" tvg-logo="https://live.fanmingming.cn/tv/ 广西卫视.png" group-title="卫视频道", 广西卫视
+http://219.150.217.47:6610/PLTV1/1440/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/ 江苏卫视.png" group-title="卫视频道", 江苏卫视
+http://219.150.217.47:6610/PLTV1/1000/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 江西卫视" tvg-logo="https://live.fanmingming.cn/tv/ 江西卫视.png" group-title="卫视频道", 江西卫视
+http://219.150.217.47:6610/PLTV1/1200/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 河北卫视" tvg-logo="https://live.fanmingming.cn/tv/ 河北卫视.png" group-title="卫视频道", 河北卫视
+http://219.150.217.47:6610/PLTV1/1180/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 河南卫视" tvg-logo="https://live.fanmingming.cn/tv/ 河南卫视.png" group-title="卫视频道", 河南卫视
+http://219.150.217.47:6610/PLTV1/580/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 河南卫视4K测试" tvg-logo="https://live.fanmingming.cn/tv/ 河南卫视4K测试.png" group-title="卫视频道", 河南卫视4K测试
+http://219.150.217.47:6610/PLTV2/2780/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/ 浙江卫视.png" group-title="卫视频道", 浙江卫视
+http://219.150.217.47:6610/PLTV1/960/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 海南卫视" tvg-logo="https://live.fanmingming.cn/tv/ 海南卫视.png" group-title="卫视频道", 海南卫视
+http://219.150.217.47:6610/PLTV1/1480/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/ 深圳卫视.png" group-title="卫视频道", 深圳卫视
+http://219.150.217.47:6610/PLTV1/1240/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/ 湖北卫视.png" group-title="卫视频道", 湖北卫视
+http://219.150.217.47:6610/PLTV1/1280/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/ 湖南卫视.png" group-title="卫视频道", 湖南卫视
+http://219.150.217.47:6610/PLTV1/1220/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/ 甘肃卫视.png" group-title="卫视频道", 甘肃卫视
+http://219.150.217.47:6610/PLTV1/1500/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/ 辽宁卫视.png" group-title="卫视频道", 辽宁卫视
+http://219.150.217.47:6610/PLTV1/1120/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 重庆卫视" tvg-logo="https://live.fanmingming.cn/tv/ 重庆卫视.png" group-title="卫视频道", 重庆卫视
+http://219.150.217.47:6610/PLTV1/1340/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 陕西卫视" tvg-logo="https://live.fanmingming.cn/tv/ 陕西卫视.png" group-title="卫视频道", 陕西卫视
+http://219.150.217.47:6610/PLTV1/1140/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name=" 黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/ 黑龙江卫视.png" group-title="卫视频道", 黑龙江卫视
+http://219.150.217.47:6610/PLTV1/1060/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://42.92.117.151:8231/udp/239.255.30.50:8231
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
@@ -25,6 +125,10 @@ http://220.169.109.72:802/udp/239.76.246.134:1234
 http://58.46.69.109:8188/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://58.46.69.109:8188/udp/239.76.246.134:1234
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
+http://171.213.172.253:8123/udp/239.94.2.51:5140
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
+http://171.213.172.253:8123/udp/239.94.2.52:5140
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
 http://110.178.145.58:8188/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
@@ -81,11 +185,277 @@ http://220.169.109.72:802/udp/239.76.246.135:1234
 http://58.46.69.109:8188/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://58.46.69.109:8188/udp/239.76.246.135:1234
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
+http://171.213.172.253:8123/udp/239.94.2.49:5140
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
+http://171.213.172.253:8123/udp/239.94.2.50:5140
 #EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰香港.png" group-title="港澳频道",凤凰香港
 http://42.92.117.151:8231/udp/239.255.30.123:8231
+#EXTINF:-1 tvg-name=" 中天大白话" tvg-logo="https://live.fanmingming.cn/tv/ 中天大白话.png" group-title="youtube", 中天大白话
+http://ncncha.cloudns.ch:9977/play?id=8o3rl1YgbmE&quality=720p
+#EXTINF:-1 tvg-name=" 中天少康戰情室1" tvg-logo="https://live.fanmingming.cn/tv/ 中天少康戰情室1.png" group-title="youtube", 中天少康戰情室1
+http://ncncha.cloudns.ch:9977/play?id=9n6quJ3uw7w&quality=720p
+#EXTINF:-1 tvg-name=" 中天少康戰情室2" tvg-logo="https://live.fanmingming.cn/tv/ 中天少康戰情室2.png" group-title="youtube", 中天少康戰情室2
+http://ncncha.cloudns.ch:9977/play?id=HvWkyIEZndI&quality=720p
+#EXTINF:-1 tvg-name=" 中天少康戰情室3" tvg-logo="https://live.fanmingming.cn/tv/ 中天少康戰情室3.png" group-title="youtube", 中天少康戰情室3
+http://ncncha.cloudns.ch:9977/play?id=798uBo4rvWA&quality=720p
+#EXTINF:-1 tvg-name=" 中天新聞" tvg-logo="https://live.fanmingming.cn/tv/ 中天新聞.png" group-title="youtube", 中天新聞
+http://ncncha.cloudns.ch:9977/play?id=vr3XyVCR4T0&quality=720p
+#EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方批美法案：借國安之名搞芯片壟斷｜外交部回應日本闖館案：日方判決避重就輕｜港市民遊客平安夜消費讚節日氣氛濃｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方批美法案：借國安之名搞芯片壟斷｜外交部回應日本闖館案：日方判決避重就輕｜港市民遊客平安夜消費讚節日氣氛濃｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方批美法案：借國安之名搞芯片壟斷｜外交部回應日本闖館案：日方判決避重就輕｜港市民遊客平安夜消費讚節日氣氛濃｜24-hour live news｜24小时直播间#鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=Ry--eMIjYLQ&quality=720p
+#EXTINF:-1 tvg-name="youtube [LIVE] 【🔴LIVE直播中】&quot;議會龍頭&quot;今揭曉副議長&quot;白&quot;成關鍵｜殉職警兄&quot;捧警服怒吼&quot;賴&quot;還沉浸勝選?!&quot;｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【🔴LIVE直播中】&quot;議會龍頭&quot;今揭曉副議長&quot;白&quot;成關鍵｜殉職警兄&quot;捧警服怒吼&quot;賴&quot;還沉浸勝選?!&quot;｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews.png" group-title="youtube",youtube [LIVE] 【🔴LIVE直播中】&quot;議會龍頭&quot;今揭曉副議長&quot;白&quot;成關鍵｜殉職警兄&quot;捧警服怒吼&quot;賴&quot;還沉浸勝選?!&quot;｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews
+http://ncncha.cloudns.ch:9977/play?id=I01jzWGaWdo&quality=720p
+#EXTINF:-1 tvg-name="youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／林信吾殺警逃死！劉世芳表態一定要上訴：政府出律師費／普發1萬來了！簡訊別亂點gov也可能是假　#新聞大白話 #少康戰情室 #國民大會 #國民開小會" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／林信吾殺警逃死！劉世芳表態一定要上訴：政府出律師費／普發1萬來了！簡訊別亂點gov也可能是假　#新聞大白話 #少康戰情室 #國民大會 #國民開小會.png" group-title="youtube",youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／林信吾殺警逃死！劉世芳表態一定要上訴：政府出律師費／普發1萬來了！簡訊別亂點gov也可能是假　#新聞大白話 #少康戰情室 #國民大會 #國民開小會
+http://ncncha.cloudns.ch:9977/play?id=Cb5MRzy0aiQ&quality=720p
+#EXTINF:-1 tvg-name="youtube [VOD] 【#精選】遼寧艦69天不靠港「自己帶一個基地走」？！6萬噸級補給艦「從日本一路南下菲律賓」創遠航紀錄！【#新聞大白話】#黃征輝 #遼寧艦 #中國海軍 #解放軍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#精選】遼寧艦69天不靠港「自己帶一個基地走」？！6萬噸級補給艦「從日本一路南下菲律賓」創遠航紀錄！【#新聞大白話】#黃征輝 #遼寧艦 #中國海軍 #解放軍.png" group-title="youtube",youtube [VOD] 【#精選】遼寧艦69天不靠港「自己帶一個基地走」？！6萬噸級補給艦「從日本一路南下菲律賓」創遠航紀錄！【#新聞大白話】#黃征輝 #遼寧艦 #中國海軍 #解放軍
+http://ncncha.cloudns.ch:9977/play?id=drmhR2J5h7A&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】川普擔心晶片法案引發與中國貿易戰【#新聞大白話】20261224 #川普 #中國 #晶片法案" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】川普擔心晶片法案引發與中國貿易戰【#新聞大白話】20261224 #川普 #中國 #晶片法案.png" group-title="youtube",youtube [VOD] 【SUB】川普擔心晶片法案引發與中國貿易戰【#新聞大白話】20261224 #川普 #中國 #晶片法案
+http://ncncha.cloudns.ch:9977/play?id=0RTv-6ZZsMM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】日網友接龍罵高市 中國掐住美國心臟？【#新聞大白話】20261224 #高市早苗 #中國 #美國" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】日網友接龍罵高市 中國掐住美國心臟？【#新聞大白話】20261224 #高市早苗 #中國 #美國.png" group-title="youtube",youtube [VOD] 【SUB】日網友接龍罵高市 中國掐住美國心臟？【#新聞大白話】20261224 #高市早苗 #中國 #美國
+http://ncncha.cloudns.ch:9977/play?id=Qbc7_TyETSo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】62年冤案平反了 巴西向中國道歉｜不尋常棄美 15位科學家集體奔華｜20261224｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】62年冤案平反了 巴西向中國道歉｜不尋常棄美 15位科學家集體奔華｜20261224｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】62年冤案平反了 巴西向中國道歉｜不尋常棄美 15位科學家集體奔華｜20261224｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=ku8sE9wfDSw&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】南韓大學串聯反彈 近萬人抗議彈劾大法院長｜林信吾殺台南2警逃死 韓國瑜:司法獨立非免死金牌｜20261224｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】南韓大學串聯反彈 近萬人抗議彈劾大法院長｜林信吾殺台南2警逃死 韓國瑜:司法獨立非免死金牌｜20261224｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】南韓大學串聯反彈 近萬人抗議彈劾大法院長｜林信吾殺台南2警逃死 韓國瑜:司法獨立非免死金牌｜20261224｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=07-Y8AD5Eps&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】習反腐成良方? 中國高官紛落馬｜拒10億美元收買 印尼總統自曝黑幕｜20261224｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】習反腐成良方? 中國高官紛落馬｜拒10億美元收買 印尼總統自曝黑幕｜20261224｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】習反腐成良方? 中國高官紛落馬｜拒10億美元收買 印尼總統自曝黑幕｜20261224｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=Ub-rD_Y1BBw&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】首見耶誕停火 生效前俄猛轟奪19命｜菲政局詭譎、小馬稱病神隱 抗中防長代打｜20261224｜辣晚報" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】首見耶誕停火 生效前俄猛轟奪19命｜菲政局詭譎、小馬稱病神隱 抗中防長代打｜20261224｜辣晚報.png" group-title="youtube",youtube [VOD] 【每日必看】首見耶誕停火 生效前俄猛轟奪19命｜菲政局詭譎、小馬稱病神隱 抗中防長代打｜20261224｜辣晚報
+http://ncncha.cloudns.ch:9977/play?id=F0a5wDP8Mfw&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【🔴LIVE直播中】"議會龍頭"今揭曉副議長"白"成關鍵｜殉職警兄"捧警服怒吼"賴"還沉浸勝選?!"｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【🔴LIVE直播中】"議會龍頭"今揭曉副議長"白"成關鍵｜殉職警兄"捧警服怒吼"賴"還沉浸勝選?!"｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【🔴LIVE直播中】"議會龍頭"今揭曉副議長"白"成關鍵｜殉職警兄"捧警服怒吼"賴"還沉浸勝選?!"｜孫怡琳/賴麗櫻 報新聞 20261225 @中天新聞CtiNews
+http://ncncha.cloudns.ch:9977/play?id=I01jzWGaWdo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 中美貿易休戰再延半年❗️特朗普：延長至2027年7月10日 重新平衡雙邊貿易關係 避免美國經濟受到衝擊 #中美關係 #特朗普 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 中美貿易休戰再延半年❗️特朗普：延長至2027年7月10日 重新平衡雙邊貿易關係 避免美國經濟受到衝擊 #中美關係 #特朗普 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 中美貿易休戰再延半年❗️特朗普：延長至2027年7月10日 重新平衡雙邊貿易關係 避免美國經濟受到衝擊 #中美關係 #特朗普 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=w4F3Z_M8Tk0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 停火前持續互襲❓烏聖誕停火協議生效前雙方高強度交火 澤連斯基譴責俄方：公然的邪惡行徑❗️#俄羅斯 #烏克蘭 #澤連斯基 #節日停火 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 停火前持續互襲❓烏聖誕停火協議生效前雙方高強度交火 澤連斯基譴責俄方：公然的邪惡行徑❗️#俄羅斯 #烏克蘭 #澤連斯基 #節日停火 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 停火前持續互襲❓烏聖誕停火協議生效前雙方高強度交火 澤連斯基譴責俄方：公然的邪惡行徑❗️#俄羅斯 #烏克蘭 #澤連斯基 #節日停火 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=f4JoBGBU77U&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室.png" group-title="youtube",youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室
+http://ncncha.cloudns.ch:9977/play?id=532Je58OwK0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室 #趙少康 #shorts #國民黨 #2028 #副議長 #藍白合 #民眾黨" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室 #趙少康 #shorts #國民黨 #2028 #副議長 #藍白合 #民眾黨.png" group-title="youtube",youtube [VOD] 北市副議長「藍白合」卡關？　趙少康轟國民黨：因小失大！佔小便宜幹什麼 #少康戰情室 #趙少康 #shorts #國民黨 #2028 #副議長 #藍白合 #民眾黨
+http://ncncha.cloudns.ch:9977/play?id=6aHVhc1mX20&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 川普送習近平聖誕大禮 中美貿易戰停火半年! 大使:他有大事要幹 先不跟中國硬碰硬 川普人間清醒?!憂晶片法案對美不利?!大使要勸川普別想太多 先搞定新國會再說" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 川普送習近平聖誕大禮 中美貿易戰停火半年! 大使:他有大事要幹 先不跟中國硬碰硬 川普人間清醒?!憂晶片法案對美不利?!大使要勸川普別想太多 先搞定新國會再說.png" group-title="youtube",youtube [VOD] 川普送習近平聖誕大禮 中美貿易戰停火半年! 大使:他有大事要幹 先不跟中國硬碰硬 川普人間清醒?!憂晶片法案對美不利?!大使要勸川普別想太多 先搞定新國會再說
+http://ncncha.cloudns.ch:9977/play?id=9K4JIjeFK5M&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 提1事指張善政是藍營「奇葩」？　沈富雄喊：打電話跟我解釋 #少康戰情室" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 提1事指張善政是藍營「奇葩」？　沈富雄喊：打電話跟我解釋 #少康戰情室.png" group-title="youtube",youtube [VOD] 提1事指張善政是藍營「奇葩」？　沈富雄喊：打電話跟我解釋 #少康戰情室
+http://ncncha.cloudns.ch:9977/play?id=n18TSg67CWA&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 新聞今日談｜美國會全票通過芯片管制法案！中方警告必將反制 不可靠實體清單、出口管制、反壟斷調查或成利器！設備國產化率已達四五成、國產芯片直追H200：美封鎖反倒逼中國突圍？｜20261224#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 新聞今日談｜美國會全票通過芯片管制法案！中方警告必將反制 不可靠實體清單、出口管制、反壟斷調查或成利器！設備國產化率已達四五成、國產芯片直追H200：美封鎖反倒逼中國突圍？｜20261224#鳳凰衛視.png" group-title="youtube",youtube [VOD] 新聞今日談｜美國會全票通過芯片管制法案！中方警告必將反制 不可靠實體清單、出口管制、反壟斷調查或成利器！設備國產化率已達四五成、國產芯片直追H200：美封鎖反倒逼中國突圍？｜20261224#鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=DQkwBUhkPeQ&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 時事大破解｜美國最嚴芯片法案對準中國！特朗普簽也難、不簽更難：拖到10天後國會換屆 法案會夭折？北京稀土反制硬扛到底 美國恐先吃不消：加息陰霾疊加斷單、AI泡沫隨時爆煲？｜20261224 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事大破解｜美國最嚴芯片法案對準中國！特朗普簽也難、不簽更難：拖到10天後國會換屆 法案會夭折？北京稀土反制硬扛到底 美國恐先吃不消：加息陰霾疊加斷單、AI泡沫隨時爆煲？｜20261224 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 時事大破解｜美國最嚴芯片法案對準中國！特朗普簽也難、不簽更難：拖到10天後國會換屆 法案會夭折？北京稀土反制硬扛到底 美國恐先吃不消：加息陰霾疊加斷單、AI泡沫隨時爆煲？｜20261224 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=ksaDrWRLfA0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 有二次爆炸風險❗️山西新絳化工廠爆炸已致5人失聯 周邊民房玻璃被震碎 現場濃煙瀰漫  #山西 #新絳 #化工廠 #爆炸 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 有二次爆炸風險❗️山西新絳化工廠爆炸已致5人失聯 周邊民房玻璃被震碎 現場濃煙瀰漫  #山西 #新絳 #化工廠 #爆炸 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 有二次爆炸風險❗️山西新絳化工廠爆炸已致5人失聯 周邊民房玻璃被震碎 現場濃煙瀰漫  #山西 #新絳 #化工廠 #爆炸 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=Qoy4hA1KkFo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 東吳男大生碰撞警車亡！肇事員警「想幫助人才從警」自責痛哭！【#大白話說新聞】#三重車禍 #東吳男大生 #警察 #殺警案" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 東吳男大生碰撞警車亡！肇事員警「想幫助人才從警」自責痛哭！【#大白話說新聞】#三重車禍 #東吳男大生 #警察 #殺警案.png" group-title="youtube",youtube [VOD] 東吳男大生碰撞警車亡！肇事員警「想幫助人才從警」自責痛哭！【#大白話說新聞】#三重車禍 #東吳男大生 #警察 #殺警案
+http://ncncha.cloudns.ch:9977/play?id=H7XehU7n2hs&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 美中貿易休兵「延長6個月」！俄烏「耶誕停火前大轟炸」俄軍狂奪20命！【#大白話說新聞】#美中貿易戰 #川普 #俄烏戰爭 #基輔" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 美中貿易休兵「延長6個月」！俄烏「耶誕停火前大轟炸」俄軍狂奪20命！【#大白話說新聞】#美中貿易戰 #川普 #俄烏戰爭 #基輔.png" group-title="youtube",youtube [VOD] 美中貿易休兵「延長6個月」！俄烏「耶誕停火前大轟炸」俄軍狂奪20命！【#大白話說新聞】#美中貿易戰 #川普 #俄烏戰爭 #基輔
+http://ncncha.cloudns.ch:9977/play?id=0vvUt2smqpc&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 美國會通過芯片法案❗️特朗普警告：對華芯片管制或引發大規模貿易戰❗️中國外交部回應：若法案落地實施必將堅決反制 #中國外交部 #芯片 #中美關係 #特朗普 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 美國會通過芯片法案❗️特朗普警告：對華芯片管制或引發大規模貿易戰❗️中國外交部回應：若法案落地實施必將堅決反制 #中國外交部 #芯片 #中美關係 #特朗普 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 美國會通過芯片法案❗️特朗普警告：對華芯片管制或引發大規模貿易戰❗️中國外交部回應：若法案落地實施必將堅決反制 #中國外交部 #芯片 #中美關係 #特朗普 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=CjO6RviRK6c&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 蔣萬安拜會黃國昌 談北市議長藍白合 ｜LIVE" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 蔣萬安拜會黃國昌 談北市議長藍白合 ｜LIVE.png" group-title="youtube",youtube [VOD] 蔣萬安拜會黃國昌 談北市議長藍白合 ｜LIVE
+http://ncncha.cloudns.ch:9977/play?id=qr1d_g4_unM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 遼寧艦逾60天不靠港創紀錄！台灣恐「腹背受敵」？前空軍副司令張延廷解析【少康上線啦精華】加入會員觀看完整版" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 遼寧艦逾60天不靠港創紀錄！台灣恐「腹背受敵」？前空軍副司令張延廷解析【少康上線啦精華】加入會員觀看完整版.png" group-title="youtube",youtube [VOD] 遼寧艦逾60天不靠港創紀錄！台灣恐「腹背受敵」？前空軍副司令張延廷解析【少康上線啦精華】加入會員觀看完整版
+http://ncncha.cloudns.ch:9977/play?id=RFMjzpfNwPc&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 鄭麗文宜蘭怒喊"吃裡扒外祭黨紀"！吳宗憲揭基隆議員選後退黨真相：十幾天前挺團結，拿不到好處就翻臉！【#政治一點明】#樊啓明 #吳宗憲" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 鄭麗文宜蘭怒喊"吃裡扒外祭黨紀"！吳宗憲揭基隆議員選後退黨真相：十幾天前挺團結，拿不到好處就翻臉！【#政治一點明】#樊啓明 #吳宗憲.png" group-title="youtube",youtube [VOD] 鄭麗文宜蘭怒喊"吃裡扒外祭黨紀"！吳宗憲揭基隆議員選後退黨真相：十幾天前挺團結，拿不到好處就翻臉！【#政治一點明】#樊啓明 #吳宗憲
+http://ncncha.cloudns.ch:9977/play?id=LHrfIh8gccg&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 雙北正副議長「藍白合破局」？！蔣萬安：溝通到最後！陳世軒參戰藍不讓【#大白話說新聞】#藍白合 #議長 #陳世軒 #蔣萬安" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 雙北正副議長「藍白合破局」？！蔣萬安：溝通到最後！陳世軒參戰藍不讓【#大白話說新聞】#藍白合 #議長 #陳世軒 #蔣萬安.png" group-title="youtube",youtube [VOD] 雙北正副議長「藍白合破局」？！蔣萬安：溝通到最後！陳世軒參戰藍不讓【#大白話說新聞】#藍白合 #議長 #陳世軒 #蔣萬安
+http://ncncha.cloudns.ch:9977/play?id=L5Sw2knRlzw&quality=360p
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1
+http://192.168.10.193:8123/TVOD/3000000001000005308.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10
+http://192.168.10.193:8123/TVOD/3000000001000031494.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-11" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-11.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-11
+http://192.168.10.193:8123/TVOD/3000000010000005837.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-12" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-12.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-12
+http://192.168.10.193:8123/TVOD/3000000020000011518.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-13" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-13.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-13
+http://192.168.10.193:8123/TVOD/3000000020000011519.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-14" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-14.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-14
+http://192.168.10.193:8123/TVOD/3000000020000011520.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-15" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-15.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-15
+http://192.168.10.193:8123/TVOD/3000000020000011521.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-16" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-16.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-16
+http://192.168.10.193:8123/TVOD/3000000020000011522.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-2" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-2.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-2
+http://192.168.10.193:8123/TVOD/3000000001000005969.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-24" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-24.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-24
+http://192.168.10.193:8123/TVOD/3000000010000000097.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-25" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-25.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-25
+http://192.168.10.193:8123/TVOD/3000000010000002019.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-26" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-26.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-26
+http://192.168.10.193:8123/TVOD/3000000010000002809.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-27" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-27.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-27
+http://192.168.10.193:8123/TVOD/3000000010000003915.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-28" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-28.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-28
+http://192.168.10.193:8123/TVOD/3000000010000004193.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-29" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-29.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-29
+http://192.168.10.193:8123/TVOD/3000000010000006077.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-3" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-3.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-3
+http://192.168.10.193:8123/TVOD/3000000001000007218.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-30" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-30.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-30
+http://192.168.10.193:8123/TVOD/3000000010000006658.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-31" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-31.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-31
+http://192.168.10.193:8123/TVOD/3000000010000009788.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-32" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-32.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-32
+http://192.168.10.193:8123/TVOD/3000000010000010833.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-33" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-33.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-33
+http://192.168.10.193:8123/TVOD/3000000010000011297.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-34" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-34.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-34
+http://192.168.10.193:8123/TVOD/3000000010000011518.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-35" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-35.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-35
+http://192.168.10.193:8123/TVOD/3000000010000012558.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-36" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-36.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-36
+http://192.168.10.193:8123/TVOD/3000000010000012616.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-37" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-37.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-37
+http://192.168.10.193:8123/TVOD/3000000010000015470.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-38" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-38.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-38
+http://192.168.10.193:8123/TVOD/3000000010000015560.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-39" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-39.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-39
+http://192.168.10.193:8123/TVOD/3000000010000017678.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-4" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-4.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-4
+http://192.168.10.193:8123/TVOD/3000000001000008001.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-40" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-40.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-40
+http://192.168.10.193:8123/TVOD/3000000010000019839.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-41" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-41.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-41
+http://192.168.10.193:8123/TVOD/3000000010000021904.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-42" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-42.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-42
+http://192.168.10.193:8123/TVOD/3000000010000023434.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-43" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-43.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-43
+http://192.168.10.193:8123/TVOD/3000000010000025380.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-44" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-44.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-44
+http://192.168.10.193:8123/TVOD/3000000010000027691.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-45" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-45.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-45
+http://192.168.10.193:8123/TVOD/3000000010000031669.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-5" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-5.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-5
+http://192.168.10.193:8123/TVOD/3000000001000008176.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-6" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-6.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-6
+http://192.168.10.193:8123/TVOD/3000000001000008379.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-7" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-7.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-7
+http://192.168.10.193:8123/TVOD/3000000001000010129.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-8" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-8.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-8
+http://192.168.10.193:8123/TVOD/3000000001000010948.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-9" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-9.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-9
+http://192.168.10.193:8123/TVOD/3000000001000028638.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩广场舞.png" group-title="咪视通",睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩广场舞.png" group-title="咪视通",睛彩广场舞.png" group-title="河南频道",tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩广场舞.png" group-title="咪视通",睛彩广场舞
+http://192.168.10.193:8123/TVOD/睛彩广场舞.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩竞技.png" group-title="咪视通",睛彩竞技" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩竞技.png" group-title="咪视通",睛彩竞技.png" group-title="河南频道",tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩竞技.png" group-title="咪视通",睛彩竞技
+http://192.168.10.193:8123/TVOD/睛彩竞技.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩篮球.png" group-title="咪视通",睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩篮球.png" group-title="咪视通",睛彩篮球.png" group-title="河南频道",tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩篮球.png" group-title="咪视通",睛彩篮球
+http://192.168.10.193:8123/TVOD/睛彩篮球.m3u8?token=itv
+#EXTINF:-1 tvg-name="tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩青少.png" group-title="咪视通",睛彩青少" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩青少.png" group-title="咪视通",睛彩青少.png" group-title="河南频道",tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睛彩青少.png" group-title="咪视通",睛彩青少
+http://192.168.10.193:8123/TVOD/睛彩青少.m3u8?token=itv
+#EXTINF:-1 tvg-name="咪咕视频-1" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-1.png" group-title="河南频道",咪咕视频-1
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-10" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-10.png" group-title="河南频道",咪咕视频-10
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-11" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-11.png" group-title="河南频道",咪咕视频-11
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-12" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-12.png" group-title="河南频道",咪咕视频-12
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-13" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-13.png" group-title="河南频道",咪咕视频-13
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-14" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-14.png" group-title="河南频道",咪咕视频-14
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-15" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-15.png" group-title="河南频道",咪咕视频-15
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-16" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-16.png" group-title="河南频道",咪咕视频-16
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-17" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-17.png" group-title="河南频道",咪咕视频-17
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-18" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-18.png" group-title="河南频道",咪咕视频-18
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-19" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-19.png" group-title="河南频道",咪咕视频-19
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-2" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-2.png" group-title="河南频道",咪咕视频-2
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-20" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-20.png" group-title="河南频道",咪咕视频-20
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-21" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-21.png" group-title="河南频道",咪咕视频-21
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015470&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-22" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-22.png" group-title="河南频道",咪咕视频-22
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000019839&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-23" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-23.png" group-title="河南频道",咪咕视频-23
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000021904&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-24" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-24.png" group-title="河南频道",咪咕视频-24
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000025380&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-25" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-25.png" group-title="河南频道",咪咕视频-25
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000027691&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-26" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-26.png" group-title="河南频道",咪咕视频-26
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000031669&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-27" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-27.png" group-title="河南频道",咪咕视频-27
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011518&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-28" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-28.png" group-title="河南频道",咪咕视频-28
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011519&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-29" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-29.png" group-title="河南频道",咪咕视频-29
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011520&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-3" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-3.png" group-title="河南频道",咪咕视频-3
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-30" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-30.png" group-title="河南频道",咪咕视频-30
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011521&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-31" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-31.png" group-title="河南频道",咪咕视频-31
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011522&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-32" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-32.png" group-title="河南频道",咪咕视频-32
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000063&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-33" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-33.png" group-title="河南频道",咪咕视频-33
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270004&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-34" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-34.png" group-title="河南频道",咪咕视频-34
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000017678&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-35" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-35.png" group-title="河南频道",咪咕视频-35
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-4" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-4.png" group-title="河南频道",咪咕视频-4
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-5" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-5.png" group-title="河南频道",咪咕视频-5
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-6" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-6.png" group-title="河南频道",咪咕视频-6
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-7" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-7.png" group-title="河南频道",咪咕视频-7
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-8" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-8.png" group-title="河南频道",咪咕视频-8
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="咪咕视频-9" tvg-logo="https://live.fanmingming.cn/tv/咪咕视频-9.png" group-title="河南频道",咪咕视频-9
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011524&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000062&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000064&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270003&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://live.fanmingming.cn/tv/睛彩广场舞.png" group-title="河南频道",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270005&livemode=1&stbId=yu&mode=1
 #EXTINF:-1 tvg-name="睛彩河北" tvg-logo="https://live.fanmingming.cn/tv/睛彩河北.png" group-title="河南频道",睛彩河北
 http://111.226.232.87:10010/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" tvg-logo="https://live.fanmingming.cn/tv/睛彩河北.png" group-title="河南频道",睛彩河北
 http://111.227.173.10:4022/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" tvg-logo="https://live.fanmingming.cn/tv/睛彩河北.png" group-title="河南频道",睛彩河北
 http://111.227.202.189:4022/rtp/239.254.200.27:6000
+#EXTINF:-1 tvg-name="睛彩河南曲艺" tvg-logo="https://live.fanmingming.cn/tv/睛彩河南曲艺.png" group-title="河南频道",睛彩河南曲艺
+http://219.150.217.47:6610/PLTV1/700/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name="睛彩移动戏曲" tvg-logo="https://live.fanmingming.cn/tv/睛彩移动戏曲.png" group-title="河南频道",睛彩移动戏曲
+http://219.150.217.47:6610/PLTV1/800/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://live.fanmingming.cn/tv/睛彩竞技.png" group-title="河南频道",睛彩竞技
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://live.fanmingming.cn/tv/睛彩竞技.png" group-title="河南频道",睛彩竞技
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011530&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://live.fanmingming.cn/tv/睛彩竞技.png" group-title="河南频道",睛彩竞技
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000060&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://live.fanmingming.cn/tv/睛彩竞技.png" group-title="河南频道",睛彩竞技
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270001&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011531&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000061&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000065&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270002&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.cn/tv/睛彩篮球.png" group-title="河南频道",睛彩篮球
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270006&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://live.fanmingming.cn/tv/睛彩青少.png" group-title="河南频道",睛彩青少
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://live.fanmingming.cn/tv/睛彩青少.png" group-title="河南频道",睛彩青少
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://live.fanmingming.cn/tv/睛彩青少.png" group-title="河南频道",睛彩青少
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000068&livemode=1&stbId=yu&mode=1
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://live.fanmingming.cn/tv/睛彩青少.png" group-title="河南频道",睛彩青少
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000006000270007&livemode=1&stbId=yu&mode=1
