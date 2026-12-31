@@ -118,15 +118,15 @@ http://220.169.109.72:802/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://220.169.109.72:802/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.28.109:8188/udp/239.76.253.134:9000
+http://58.46.29.1:8188/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
-http://58.46.28.109:8188/udp/239.76.246.134:1234
+http://58.46.29.1:8188/udp/239.76.246.134:1234
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://171.213.172.253:8123/udp/239.94.2.51:5140
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰中文.png" group-title="港澳频道",凤凰中文
 http://171.213.172.253:8123/udp/239.94.2.52:5140
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
-http://110.178.145.215:8188/udp/239.1.1.126:8126
+http://110.178.145.238:8188/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
 http://223.10.161.23:8459/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰卫视" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视.png" group-title="卫视频道",凤凰卫视
@@ -144,7 +144,7 @@ http://111.226.232.87:10010/rtp/239.254.201.3:5227
 #EXTINF:-1 tvg-name="凤凰卫视资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="卫视频道",凤凰卫视资讯台
 http://111.227.202.12:4022/rtp/239.254.201.3:5227
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://110.178.145.215:8188/udp/239.1.1.127:8127
+http://110.178.145.238:8188/udp/239.1.1.127:8127
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://223.10.161.23:8459/udp/239.1.1.127:8127
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -168,9 +168,9 @@ http://220.169.109.72:802/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://220.169.109.72:802/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.28.109:8188/udp/239.76.253.135:9000
+http://58.46.29.1:8188/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
-http://58.46.28.109:8188/udp/239.76.246.135:1234
+http://58.46.29.1:8188/udp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
 http://171.213.172.253:8123/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯.png" group-title="港澳频道",凤凰资讯
@@ -187,60 +187,58 @@ http://ncncha.cloudns.ch:9977/play?id=HvWkyIEZndI&quality=720p
 http://ncncha.cloudns.ch:9977/play?id=798uBo4rvWA&quality=720p
 #EXTINF:-1 tvg-name=" 中天新聞" tvg-logo="https://live.fanmingming.cn/tv/ 中天新聞.png" group-title="youtube", 中天新聞
 http://ncncha.cloudns.ch:9977/play?id=vr3XyVCR4T0&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方回應特朗普涉台言論：民進黨倚外謀獨痴心妄想｜美古多次密談破裂 古方批美敲詐勒索｜阿根廷百團抗議美軍襲古巴｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方回應特朗普涉台言論：民進黨倚外謀獨痴心妄想｜美古多次密談破裂 古方批美敲詐勒索｜阿根廷百團抗議美軍襲古巴｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】中方回應特朗普涉台言論：民進黨倚外謀獨痴心妄想｜美古多次密談破裂 古方批美敲詐勒索｜阿根廷百團抗議美軍襲古巴｜24-hour live news｜24小时直播间#鳳凰衛視
+#EXTINF:-1 tvg-name="youtube [LIVE] 【鳳凰衛視#24小時直播間 】習近平與普京互致新年賀電｜特朗普就空襲古巴致函國會稱打擊有限｜俄烏新年停火生效前 兩軍繼續互攻｜24-hour live news｜24小时直播间#鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【鳳凰衛視#24小時直播間 】習近平與普京互致新年賀電｜特朗普就空襲古巴致函國會稱打擊有限｜俄烏新年停火生效前 兩軍繼續互攻｜24-hour live news｜24小时直播间#鳳凰衛視.png" group-title="youtube",youtube [LIVE] 【鳳凰衛視#24小時直播間 】習近平與普京互致新年賀電｜特朗普就空襲古巴致函國會稱打擊有限｜俄烏新年停火生效前 兩軍繼續互攻｜24-hour live news｜24小时直播间#鳳凰衛視
 http://ncncha.cloudns.ch:9977/play?id=Ry--eMIjYLQ&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 【🔴LIVE直播中】我駐美&quot;2架F16追撞起火&quot;舊機停產&quot;修復難度高!?&quot;｜出包!賴親授&quot;選將背帶印錯&quot;高鐵&quot;春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 【🔴LIVE直播中】我駐美&quot;2架F16追撞起火&quot;舊機停產&quot;修復難度高!?&quot;｜出包!賴親授&quot;選將背帶印錯&quot;高鐵&quot;春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews.png" group-title="youtube",youtube [LIVE] 【🔴LIVE直播中】我駐美&quot;2架F16追撞起火&quot;舊機停產&quot;修復難度高!?&quot;｜出包!賴親授&quot;選將背帶印錯&quot;高鐵&quot;春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=VLiS3FslRVg&quality=720p
-#EXTINF:-1 tvg-name="youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／停飛10年！國台辦：今起恢復武漢台南直航／美亞利桑那2架F-16戰機相撞起火！為我國空軍所有　#新聞大白話 #少康戰情室 #國民大會 #國民開小會" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／停飛10年！國台辦：今起恢復武漢台南直航／美亞利桑那2架F-16戰機相撞起火！為我國空軍所有　#新聞大白話 #少康戰情室 #國民大會 #國民開小會.png" group-title="youtube",youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／停飛10年！國台辦：今起恢復武漢台南直航／美亞利桑那2架F-16戰機相撞起火！為我國空軍所有　#新聞大白話 #少康戰情室 #國民大會 #國民開小會
+#EXTINF:-1 tvg-name="youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／「豪豬法案」川普簽了！加速對台軍售、審查期縮至15天／外媒揭習近平按兵不動「3大顧慮」　#新聞大白話 #少康戰情室 #國民大會 #國民開小會" tvg-logo="https://live.fanmingming.cn/tv/youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／「豪豬法案」川普簽了！加速對台軍售、審查期縮至15天／外媒揭習近平按兵不動「3大顧慮」　#新聞大白話 #少康戰情室 #國民大會 #國民開小會.png" group-title="youtube",youtube [LIVE] 🔴【LIVE】#TVBS政經說　政論24小時互動直播／「豪豬法案」川普簽了！加速對台軍售、審查期縮至15天／外媒揭習近平按兵不動「3大顧慮」　#新聞大白話 #少康戰情室 #國民大會 #國民開小會
 http://ncncha.cloudns.ch:9977/play?id=Cb5MRzy0aiQ&quality=720p
-#EXTINF:-1 tvg-name="youtube [VOD] Trump Gives China an Excuse to Invade? Cuba Today  Taiwan Tomorrow? ⚠️ 🇹🇼 #shorts" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] Trump Gives China an Excuse to Invade? Cuba Today  Taiwan Tomorrow? ⚠️ 🇹🇼 #shorts.png" group-title="youtube",youtube [VOD] Trump Gives China an Excuse to Invade? Cuba Today  Taiwan Tomorrow? ⚠️ 🇹🇼 #shorts
-http://ncncha.cloudns.ch:9977/play?id=2iGKSsvapuk&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【#完整版不間斷】駐美F-16地面碰撞起火　台美F-16訓練30年首度受矚目？ #少康戰情室 20261230" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#完整版不間斷】駐美F-16地面碰撞起火　台美F-16訓練30年首度受矚目？ #少康戰情室 20261230.png" group-title="youtube",youtube [VOD] 【#完整版不間斷】駐美F-16地面碰撞起火　台美F-16訓練30年首度受矚目？ #少康戰情室 20261230
-http://ncncha.cloudns.ch:9977/play?id=tGdUADbQ8B8&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】中日GDP差距擴大？中國出手報復美國？【#新聞大白話】20261230 #字幕版 #中國 #GDP #美國" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】中日GDP差距擴大？中國出手報復美國？【#新聞大白話】20261230 #字幕版 #中國 #GDP #美國.png" group-title="youtube",youtube [VOD] 【SUB】中日GDP差距擴大？中國出手報復美國？【#新聞大白話】20261230 #字幕版 #中國 #GDP #美國
-http://ncncha.cloudns.ch:9977/play?id=YNvtV-5qles&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】美軍打古巴超離譜 安理會四常反美國【#新聞大白話】20261230 #字幕版 #中國 #古巴 #安理會" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】美軍打古巴超離譜 安理會四常反美國【#新聞大白話】20261230 #字幕版 #中國 #古巴 #安理會.png" group-title="youtube",youtube [VOD] 【SUB】美軍打古巴超離譜 安理會四常反美國【#新聞大白話】20261230 #字幕版 #中國 #古巴 #安理會
-http://ncncha.cloudns.ch:9977/play?id=FsknmOpXNEQ&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播#LIVE】蔣萬安攜手李四川 赴行政院會爭雙北399月票20261231@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播#LIVE】蔣萬安攜手李四川 赴行政院會爭雙北399月票20261231@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【中天直播#LIVE】蔣萬安攜手李四川 赴行政院會爭雙北399月票20261231@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=85DH7lyrLa4&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播#LIVE】迎戰跨年商機 超商備戰台北101周邊 20261231@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播#LIVE】迎戰跨年商機 超商備戰台北101周邊 20261231@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【中天直播#LIVE】迎戰跨年商機 超商備戰台北101周邊 20261231@中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=wBxtMV9l16c&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【完整版上集】美議員警告：中國可能採同樣邏輯打台灣　川普空襲古巴開先例？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版上集】美議員警告：中國可能採同樣邏輯打台灣　川普空襲古巴開先例？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍.png" group-title="youtube",youtube [VOD] 【完整版上集】美議員警告：中國可能採同樣邏輯打台灣　川普空襲古巴開先例？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍
-http://ncncha.cloudns.ch:9977/play?id=MgQj-e4YmSw&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【完整版下集】盧秀燕遲未鬆口拱韓擁侯聲音起　基層焦慮藍營整隊等誰先出牌？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版下集】盧秀燕遲未鬆口拱韓擁侯聲音起　基層焦慮藍營整隊等誰先出牌？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍.png" group-title="youtube",youtube [VOD] 【完整版下集】盧秀燕遲未鬆口拱韓擁侯聲音起　基層焦慮藍營整隊等誰先出牌？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍
-http://ncncha.cloudns.ch:9977/play?id=SvWmMfM_XwE&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【完整版中集】起火影片曝！我駐美F-16戰機驚傳相撞　機身噴滿泡沫？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【完整版中集】起火影片曝！我駐美F-16戰機驚傳相撞　機身噴滿泡沫？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍.png" group-title="youtube",youtube [VOD] 【完整版中集】起火影片曝！我駐美F-16戰機驚傳相撞　機身噴滿泡沫？#少康戰情室 20261230 #張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍
-http://ncncha.cloudns.ch:9977/play?id=zQHJgeJ9w84&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【戴立綱報氣象】跨年夜"這三地"降雨多雲 東北風增強挾帶冷空氣  20261231" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【戴立綱報氣象】跨年夜"這三地"降雨多雲 東北風增強挾帶冷空氣  20261231.png" group-title="youtube",youtube [VOD] 【戴立綱報氣象】跨年夜"這三地"降雨多雲 東北風增強挾帶冷空氣  20261231
-http://ncncha.cloudns.ch:9977/play?id=J7FX51NXLME&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】我駐美2架F-16 追撞起火 | 續追索羅斯補助真相 白營:法律前人人平等 沈伯洋不該有特權 20261231" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】我駐美2架F-16 追撞起火 | 續追索羅斯補助真相 白營:法律前人人平等 沈伯洋不該有特權 20261231.png" group-title="youtube",youtube [VOD] 【每日必看】我駐美2架F-16 追撞起火 | 續追索羅斯補助真相 白營:法律前人人平等 沈伯洋不該有特權 20261231
-http://ncncha.cloudns.ch:9977/play?id=4yRcwrogdBo&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】美女主播空降立委補選 王淺秋:是要選啦啦隊? | 忘了關麥 林宜瑾涉貪私語"賴醫師關心官司" 20261231" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】美女主播空降立委補選 王淺秋:是要選啦啦隊? | 忘了關麥 林宜瑾涉貪私語"賴醫師關心官司" 20261231.png" group-title="youtube",youtube [VOD] 【每日必看】美女主播空降立委補選 王淺秋:是要選啦啦隊? | 忘了關麥 林宜瑾涉貪私語"賴醫師關心官司" 20261231
-http://ncncha.cloudns.ch:9977/play?id=W7s0iN9S2zA&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 【🔴LIVE直播中】我駐美"2架F16追撞起火"舊機停產"修復難度高!?"｜出包!賴親授"選將背帶印錯"高鐵"春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【🔴LIVE直播中】我駐美"2架F16追撞起火"舊機停產"修復難度高!?"｜出包!賴親授"選將背帶印錯"高鐵"春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【🔴LIVE直播中】我駐美"2架F16追撞起火"舊機停產"修復難度高!?"｜出包!賴親授"選將背帶印錯"高鐵"春節自由座上錯視同無票｜ 蘇貞蓉/孫怡琳 報新聞20261231 @中天新聞CtiNews
-http://ncncha.cloudns.ch:9977/play?id=VLiS3FslRVg&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 川普唐羅主義「恐成中犯台藉口」？！多國譴責「引爆全球反美抗議」英國也挺不動！【#大白話說新聞】#川普 #古巴 #中國犯台 #唐羅主義" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 川普唐羅主義「恐成中犯台藉口」？！多國譴責「引爆全球反美抗議」英國也挺不動！【#大白話說新聞】#川普 #古巴 #中國犯台 #唐羅主義.png" group-title="youtube",youtube [VOD] 川普唐羅主義「恐成中犯台藉口」？！多國譴責「引爆全球反美抗議」英國也挺不動！【#大白話說新聞】#川普 #古巴 #中國犯台 #唐羅主義
-http://ncncha.cloudns.ch:9977/play?id=IOf9sK0Yb5o&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 年度消費觀察：配料表成消費考卷，👀看看誰上桌了～#天然植物飲料 #WALOVI #王老吉 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 年度消費觀察：配料表成消費考卷，👀看看誰上桌了～#天然植物飲料 #WALOVI #王老吉 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 年度消費觀察：配料表成消費考卷，👀看看誰上桌了～#天然植物飲料 #WALOVI #王老吉 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=RK6_yXEOTBU&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 我空軍「2架F-16在美追撞」！台美3飛官脫險FAA介入調查！【#大白話說新聞】#F16 #追撞 #空難 #飛官" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 我空軍「2架F-16在美追撞」！台美3飛官脫險FAA介入調查！【#大白話說新聞】#F16 #追撞 #空難 #飛官.png" group-title="youtube",youtube [VOD] 我空軍「2架F-16在美追撞」！台美3飛官脫險FAA介入調查！【#大白話說新聞】#F16 #追撞 #空難 #飛官
-http://ncncha.cloudns.ch:9977/play?id=wBaRq15yD9M&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 數發部MyData遭駭近46萬戶籍資料疑外洩 政府資安防線破大洞【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 數發部MyData遭駭近46萬戶籍資料疑外洩 政府資安防線破大洞【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍.png" group-title="youtube",youtube [VOD] 數發部MyData遭駭近46萬戶籍資料疑外洩 政府資安防線破大洞【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍
-http://ncncha.cloudns.ch:9977/play?id=C_-j83ugwEY&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 新聞今日談｜特朗普打古巴只是“政治作秀”？自曝動手前曾通知古巴高層、打完即喊大勝、警告別還手！古巴恐反擊美軍關塔那摩基地：特朗普想見好就收 古巴肯罷休？｜20261230 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 新聞今日談｜特朗普打古巴只是“政治作秀”？自曝動手前曾通知古巴高層、打完即喊大勝、警告別還手！古巴恐反擊美軍關塔那摩基地：特朗普想見好就收 古巴肯罷休？｜20261230 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 新聞今日談｜特朗普打古巴只是“政治作秀”？自曝動手前曾通知古巴高層、打完即喊大勝、警告別還手！古巴恐反擊美軍關塔那摩基地：特朗普想見好就收 古巴肯罷休？｜20261230 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=0o4tuNk-kz8&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 時事三對論｜內塔尼亞胡恐遭“滅頂之災”？哈馬斯突襲失守要查、選後攻伊令傳遭軍方攔下、貪腐指控纏身！新總理艾森科特欲借清算立威？陳景祥：特朗普也未必想老友回朝！｜20261230 #鳳凰衛視 #粵語" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事三對論｜內塔尼亞胡恐遭“滅頂之災”？哈馬斯突襲失守要查、選後攻伊令傳遭軍方攔下、貪腐指控纏身！新總理艾森科特欲借清算立威？陳景祥：特朗普也未必想老友回朝！｜20261230 #鳳凰衛視 #粵語.png" group-title="youtube",youtube [VOD] 時事三對論｜內塔尼亞胡恐遭“滅頂之災”？哈馬斯突襲失守要查、選後攻伊令傳遭軍方攔下、貪腐指控纏身！新總理艾森科特欲借清算立威？陳景祥：特朗普也未必想老友回朝！｜20261230 #鳳凰衛視 #粵語
-http://ncncha.cloudns.ch:9977/play?id=JUiVWTSRdnA&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 時事大破解｜美軍突襲古巴卻避開礦區！無人機威脅只是幌子？古巴坐擁全球約4%鈷礦儲量 礦企市值遭制裁重挫！特朗普欲低價收割資源、掌控港口航道：最怕古巴反擊斷了財路？｜20261230 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 時事大破解｜美軍突襲古巴卻避開礦區！無人機威脅只是幌子？古巴坐擁全球約4%鈷礦儲量 礦企市值遭制裁重挫！特朗普欲低價收割資源、掌控港口航道：最怕古巴反擊斷了財路？｜20261230 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 時事大破解｜美軍突襲古巴卻避開礦區！無人機威脅只是幌子？古巴坐擁全球約4%鈷礦儲量 礦企市值遭制裁重挫！特朗普欲低價收割資源、掌控港口航道：最怕古巴反擊斷了財路？｜20261230 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=IJ3lYBVG3q8&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 特朗普：魯比奧與古巴代表談判進展順利‼️稱其父母來自與古巴“沒人比他更了解” #特朗普 #古巴 #魯比奧 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 特朗普：魯比奧與古巴代表談判進展順利‼️稱其父母來自與古巴“沒人比他更了解” #特朗普 #古巴 #魯比奧 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 特朗普：魯比奧與古巴代表談判進展順利‼️稱其父母來自與古巴“沒人比他更了解” #特朗普 #古巴 #魯比奧 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=x6eQHCr41e0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 美國指中國利用古巴開展情報活動❓中國代表當場追加發言駁斥：純屬無稽之談❗️ #美國 #古巴 #中國 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 美國指中國利用古巴開展情報活動❓中國代表當場追加發言駁斥：純屬無稽之談❗️ #美國 #古巴 #中國 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 美國指中國利用古巴開展情報活動❓中國代表當場追加發言駁斥：純屬無稽之談❗️ #美國 #古巴 #中國 #鳳凰衛視
-http://ncncha.cloudns.ch:9977/play?id=idGgYYvQJJ0&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 跨年夜冷氣團殺到「越晚越冷」! 元旦連假先濕後乾「連凍3天探10度」！【#大白話說新聞】#跨年 #元旦 #天氣 #冷氣團" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 跨年夜冷氣團殺到「越晚越冷」! 元旦連假先濕後乾「連凍3天探10度」！【#大白話說新聞】#跨年 #元旦 #天氣 #冷氣團.png" group-title="youtube",youtube [VOD] 跨年夜冷氣團殺到「越晚越冷」! 元旦連假先濕後乾「連凍3天探10度」！【#大白話說新聞】#跨年 #元旦 #天氣 #冷氣團
-http://ncncha.cloudns.ch:9977/play?id=XUIDlhM6vU4&quality=360p
-#EXTINF:-1 tvg-name="youtube [VOD] 鄭麗文突曬腳踩”小黃鞋”  新鞋顏色有玄機逼急藍白支持者？【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 鄭麗文突曬腳踩”小黃鞋”  新鞋顏色有玄機逼急藍白支持者？【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍.png" group-title="youtube",youtube [VOD] 鄭麗文突曬腳踩”小黃鞋”  新鞋顏色有玄機逼急藍白支持者？【#今日精華搶先看】少康戰情室 20261230｜#張嘉玲 #陳琬惠 #尹乃菁 #賴士葆 #游淑慧 #唐湘龍
-http://ncncha.cloudns.ch:9977/play?id=TOchecfdwzs&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 56不能亡! 睽違十年重回跨年舞台 一首「我難過」全場回憶殺爆棚#shorts" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 56不能亡! 睽違十年重回跨年舞台 一首「我難過」全場回憶殺爆棚#shorts.png" group-title="youtube",youtube [VOD] 56不能亡! 睽違十年重回跨年舞台 一首「我難過」全場回憶殺爆棚#shorts
+http://ncncha.cloudns.ch:9977/play?id=_aHDVOciwr8&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【#精選】賴清德年末「恐留下最大水門案」？！林宜瑾忘關麥「賴醫師關心我的官司」私聊官司全都錄！【#新聞大白話】#林宜瑾 #賴清德 #吳思瑤 #賴醫師" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【#精選】賴清德年末「恐留下最大水門案」？！林宜瑾忘關麥「賴醫師關心我的官司」私聊官司全都錄！【#新聞大白話】#林宜瑾 #賴清德 #吳思瑤 #賴醫師.png" group-title="youtube",youtube [VOD] 【#精選】賴清德年末「恐留下最大水門案」？！林宜瑾忘關麥「賴醫師關心我的官司」私聊官司全都錄！【#新聞大白話】#林宜瑾 #賴清德 #吳思瑤 #賴醫師
+http://ncncha.cloudns.ch:9977/play?id=Zp2JyxQv1ck&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】古巴對美寧死不屈 日網群嘲高市敲鐘【#新聞大白話】20261231 #字幕版 #古巴 #美國 #日本" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】古巴對美寧死不屈 日網群嘲高市敲鐘【#新聞大白話】20261231 #字幕版 #古巴 #美國 #日本.png" group-title="youtube",youtube [VOD] 【SUB】古巴對美寧死不屈 日網群嘲高市敲鐘【#新聞大白話】20261231 #字幕版 #古巴 #美國 #日本
+http://ncncha.cloudns.ch:9977/play?id=O8zVgGNTHt0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【SUB】日本焦慮中國反超？ 中方對美發出三問【#新聞大白話】20261231 #字幕版 #中國 #古巴 #日本" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【SUB】日本焦慮中國反超？ 中方對美發出三問【#新聞大白話】20261231 #字幕版 #中國 #古巴 #日本.png" group-title="youtube",youtube [VOD] 【SUB】日本焦慮中國反超？ 中方對美發出三問【#新聞大白話】20261231 #字幕版 #中國 #古巴 #日本
+http://ncncha.cloudns.ch:9977/play?id=aqDPZRHFh5o&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播#LIVE】義大跨年加碼無人機 999秒煙火迎2027 20261231@中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播#LIVE】義大跨年加碼無人機 999秒煙火迎2027 20261231@中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【中天直播#LIVE】義大跨年加碼無人機 999秒煙火迎2027 20261231@中天新聞CtiNews
+http://ncncha.cloudns.ch:9977/play?id=IqPm3Sumyak&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【中天直播#LIVE】高雄跨年雄嗨趴登場 金曲日團豪華卡司 20261231 @中天新聞CtiNews" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【中天直播#LIVE】高雄跨年雄嗨趴登場 金曲日團豪華卡司 20261231 @中天新聞CtiNews.png" group-title="youtube",youtube [VOD] 【中天直播#LIVE】高雄跨年雄嗨趴登場 金曲日團豪華卡司 20261231 @中天新聞CtiNews
+http://ncncha.cloudns.ch:9977/play?id=CMztR95lxEc&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【少康上線啦20261231】川普打古巴關台灣什麼事 美專家稱給北京武力犯台理由？川普稱台灣就是中國 專家指北京歷史課奏效恐放大棄台論？#吳斯懷 #趙少康" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【少康上線啦20261231】川普打古巴關台灣什麼事 美專家稱給北京武力犯台理由？川普稱台灣就是中國 專家指北京歷史課奏效恐放大棄台論？#吳斯懷 #趙少康.png" group-title="youtube",youtube [VOD] 【少康上線啦20261231】川普打古巴關台灣什麼事 美專家稱給北京武力犯台理由？川普稱台灣就是中國 專家指北京歷史課奏效恐放大棄台論？#吳斯懷 #趙少康
+http://ncncha.cloudns.ch:9977/play?id=OSCUdJqZyr0&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】倒數賞煙火湧散場潮 捷運輕軌加開疏運 20261231" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】倒數賞煙火湧散場潮 捷運輕軌加開疏運 20261231.png" group-title="youtube",youtube [VOD] 【每日必看】倒數賞煙火湧散場潮 捷運輕軌加開疏運 20261231
+http://ncncha.cloudns.ch:9977/play?id=9HoN705h_CY&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【每日必看】台中1888發馬卡龍煙火迎新年 遊客嗨喊:明年再來 20261231" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【每日必看】台中1888發馬卡龍煙火迎新年 遊客嗨喊:明年再來 20261231.png" group-title="youtube",youtube [VOD] 【每日必看】台中1888發馬卡龍煙火迎新年 遊客嗨喊:明年再來 20261231
+http://ncncha.cloudns.ch:9977/play?id=__LNi--8yHg&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜2027即將到來🎆 北京、香港、澳門、台北四地連線 直擊跨年盛況‼️共迎零點鐘聲 一起奔赴嶄新的一年！｜#鳳凰衛視 #跨年 #倒數 #2027 #新年" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜2027即將到來🎆 北京、香港、澳門、台北四地連線 直擊跨年盛況‼️共迎零點鐘聲 一起奔赴嶄新的一年！｜#鳳凰衛視 #跨年 #倒數 #2027 #新年.png" group-title="youtube",youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜2027即將到來🎆 北京、香港、澳門、台北四地連線 直擊跨年盛況‼️共迎零點鐘聲 一起奔赴嶄新的一年！｜#鳳凰衛視 #跨年 #倒數 #2027 #新年
+http://ncncha.cloudns.ch:9977/play?id=Btjy0-V2DBo&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜香港2027跨年煙花匯演‼️15分鐘創歷年最長紀錄、逾5萬枚煙花維港綻放！“孔雀開屏”首度登場｜#鳳凰衛視 #香港 #跨年煙花 #2027" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜香港2027跨年煙花匯演‼️15分鐘創歷年最長紀錄、逾5萬枚煙花維港綻放！“孔雀開屏”首度登場｜#鳳凰衛視 #香港 #跨年煙花 #2027.png" group-title="youtube",youtube [VOD] 【直播回顧】鳳凰全球直擊LIVE｜香港2027跨年煙花匯演‼️15分鐘創歷年最長紀錄、逾5萬枚煙花維港綻放！“孔雀開屏”首度登場｜#鳳凰衛視 #香港 #跨年煙花 #2027
+http://ncncha.cloudns.ch:9977/play?id=XtgkMrQ1W8E&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 中醫名家大講堂｜想要保護血管 竟然要先學會補腎？ #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #補腎" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 中醫名家大講堂｜想要保護血管 竟然要先學會補腎？ #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #補腎.png" group-title="youtube",youtube [VOD] 中醫名家大講堂｜想要保護血管 竟然要先學會補腎？ #鳳凰衛視 #鳳凰大健康 #中醫名家大講堂 #補腎
+http://ncncha.cloudns.ch:9977/play?id=tW8Yet8VQ2I&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 名偵探柯南陪劍湖山跨年 888秒煙火+無人機燈光秀歡慶2027" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 名偵探柯南陪劍湖山跨年 888秒煙火+無人機燈光秀歡慶2027.png" group-title="youtube",youtube [VOD] 名偵探柯南陪劍湖山跨年 888秒煙火+無人機燈光秀歡慶2027
+http://ncncha.cloudns.ch:9977/play?id=qV6GpRJS8ag&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室.png" group-title="youtube",youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室
+http://ncncha.cloudns.ch:9977/play?id=uLO1G2OLmXg&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室 #趙少康 #shorts #唐湘龍 #侯友宜 #韓國瑜 #盧秀燕 #2028" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室 #趙少康 #shorts #唐湘龍 #侯友宜 #韓國瑜 #盧秀燕 #2028.png" group-title="youtube",youtube [VOD] 唐湘龍1理由勸退侯友宜、韓國瑜　指盧秀燕選2028有優勢 #少康戰情室 #趙少康 #shorts #唐湘龍 #侯友宜 #韓國瑜 #盧秀燕 #2028
+http://ncncha.cloudns.ch:9977/play?id=Gz_3CV97dHQ&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 川普炸古巴給北京武力犯台理由？　吳斯懷曝凌晨3點半攻擊內幕【少康上線啦精華】加入會員觀看完整版" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 川普炸古巴給北京武力犯台理由？　吳斯懷曝凌晨3點半攻擊內幕【少康上線啦精華】加入會員觀看完整版.png" group-title="youtube",youtube [VOD] 川普炸古巴給北京武力犯台理由？　吳斯懷曝凌晨3點半攻擊內幕【少康上線啦精華】加入會員觀看完整版
+http://ncncha.cloudns.ch:9977/play?id=QVeYAE5fE10&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 川普簽了「豪豬法案」台灣成「北約+」？！哈瓦那「現重武裝士兵」古巴備戰？【#大白話說新聞】#美台軍售 #豪豬法案 #川普 #古巴" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 川普簽了「豪豬法案」台灣成「北約+」？！哈瓦那「現重武裝士兵」古巴備戰？【#大白話說新聞】#美台軍售 #豪豬法案 #川普 #古巴.png" group-title="youtube",youtube [VOD] 川普簽了「豪豬法案」台灣成「北約+」？！哈瓦那「現重武裝士兵」古巴備戰？【#大白話說新聞】#美台軍售 #豪豬法案 #川普 #古巴
+http://ncncha.cloudns.ch:9977/play?id=-7xNmk1t_EM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 找凃二姐戰台南根本血饅頭？Cheap 痛批謝龍介不敢自己選"騙誰不懂遞補"：國民黨幕僚智力只有20嗎！【#政治一點明】#樊啓明 #網紅Cheap" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 找凃二姐戰台南根本血饅頭？Cheap 痛批謝龍介不敢自己選"騙誰不懂遞補"：國民黨幕僚智力只有20嗎！【#政治一點明】#樊啓明 #網紅Cheap.png" group-title="youtube",youtube [VOD] 找凃二姐戰台南根本血饅頭？Cheap 痛批謝龍介不敢自己選"騙誰不懂遞補"：國民黨幕僚智力只有20嗎！【#政治一點明】#樊啓明 #網紅Cheap
+http://ncncha.cloudns.ch:9977/play?id=YeZRf3PsxnM&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 東南亞再傳“吉”訊！從渠道合作到區域協同，王老吉WALOVI持續加速織密東南亞本土渠道網絡 #王老吉WALOVI #中國王老吉世界WALOVI #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 東南亞再傳“吉”訊！從渠道合作到區域協同，王老吉WALOVI持續加速織密東南亞本土渠道網絡 #王老吉WALOVI #中國王老吉世界WALOVI #鳳凰衛視.png" group-title="youtube",youtube [VOD] 東南亞再傳“吉”訊！從渠道合作到區域協同，王老吉WALOVI持續加速織密東南亞本土渠道網絡 #王老吉WALOVI #中國王老吉世界WALOVI #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=ubm4GJqAlcg&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 美國打古巴外交部不敢吭聲？　尹乃菁一句話點出台灣危機 #少康戰情室" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 美國打古巴外交部不敢吭聲？　尹乃菁一句話點出台灣危機 #少康戰情室.png" group-title="youtube",youtube [VOD] 美國打古巴外交部不敢吭聲？　尹乃菁一句話點出台灣危機 #少康戰情室
+http://ncncha.cloudns.ch:9977/play?id=4CL1_diNlKk&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 賴醫師是誰？小段是誰？林宜瑾國會忘記關MIC「被賴醫師關心官司」？！【#大白話說新聞】#林宜瑾 #賴醫師 #小段 #司法" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 賴醫師是誰？小段是誰？林宜瑾國會忘記關MIC「被賴醫師關心官司」？！【#大白話說新聞】#林宜瑾 #賴醫師 #小段 #司法.png" group-title="youtube",youtube [VOD] 賴醫師是誰？小段是誰？林宜瑾國會忘記關MIC「被賴醫師關心官司」？！【#大白話說新聞】#林宜瑾 #賴醫師 #小段 #司法
+http://ncncha.cloudns.ch:9977/play?id=3ZCOrvMWj6c&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 跨年夜探13度！北東入夜飄雨「追曙光恐無望」急凍到週一清晨！【#大白話說新聞】#跨年夜 #天氣 #冷氣團 #保暖" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 跨年夜探13度！北東入夜飄雨「追曙光恐無望」急凍到週一清晨！【#大白話說新聞】#跨年夜 #天氣 #冷氣團 #保暖.png" group-title="youtube",youtube [VOD] 跨年夜探13度！北東入夜飄雨「追曙光恐無望」急凍到週一清晨！【#大白話說新聞】#跨年夜 #天氣 #冷氣團 #保暖
+http://ncncha.cloudns.ch:9977/play?id=JCJ_HFNsT9M&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 金正恩：2027年要更加重視發展同中國關係❗️這是朝鮮對外政策的第一項戰略任務 #金正恩 #中國 #中朝 #鳳凰衛視" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 金正恩：2027年要更加重視發展同中國關係❗️這是朝鮮對外政策的第一項戰略任務 #金正恩 #中國 #中朝 #鳳凰衛視.png" group-title="youtube",youtube [VOD] 金正恩：2027年要更加重視發展同中國關係❗️這是朝鮮對外政策的第一項戰略任務 #金正恩 #中國 #中朝 #鳳凰衛視
+http://ncncha.cloudns.ch:9977/play?id=bnhIk4m88Ds&quality=360p
+#EXTINF:-1 tvg-name="youtube [VOD] 鳳凰全球直擊LIVE｜2027天安門廣場元旦升旗儀式‼️五星紅旗迎風冉冉升起 一同開啟嶄新一年！【現場畫面】｜#鳳凰衛視 #天安門 #升旗儀式 #元旦 #2027" tvg-logo="https://live.fanmingming.cn/tv/youtube [VOD] 鳳凰全球直擊LIVE｜2027天安門廣場元旦升旗儀式‼️五星紅旗迎風冉冉升起 一同開啟嶄新一年！【現場畫面】｜#鳳凰衛視 #天安門 #升旗儀式 #元旦 #2027.png" group-title="youtube",youtube [VOD] 鳳凰全球直擊LIVE｜2027天安門廣場元旦升旗儀式‼️五星紅旗迎風冉冉升起 一同開啟嶄新一年！【現場畫面】｜#鳳凰衛視 #天安門 #升旗儀式 #元旦 #2027
+http://ncncha.cloudns.ch:9977/play?id=39AuewhA1ws&quality=360p
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-1
 http://192.168.10.193:8123/TVOD/3000000001000005308.m3u8?token=itv
 #EXTINF:-1 tvg-name="tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10" tvg-logo="https://live.fanmingming.cn/tv/tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10.png" group-title="河南频道",tvg-id="咪咕视频" tvg-name="咪咕视频" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png" group-title="咪视通",咪咕视频-10
